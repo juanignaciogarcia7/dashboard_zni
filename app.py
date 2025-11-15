@@ -87,7 +87,7 @@ st.markdown(
 # st.subheader('Bootcamp Talento Tech')
 
 st.markdown('<a id="inicio"></a><br><br>', unsafe_allow_html=True)
-st.image('img/encabezadodashboard.png')
+st.image('encabezado.png')
 ###############################################################################
 #                        TAMAÑO DEL CONJUNTO DE DATOS                         #
 ###############################################################################
